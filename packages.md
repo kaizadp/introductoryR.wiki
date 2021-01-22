@@ -1,7 +1,7 @@
 ----
 
 ## Installing packages
-<img align="right"  width = "400" src="images/install_package.png">
+<img align="right"  width = "400" src="images/byb/install_package.png">
 
 ### from CRAN  
 #### OPTION 1: search the CRAN database  
