@@ -1,3 +1,3 @@
 - [[Home]]
 - [[Before you begin]]
-- [[`tidyverse`]]
+- [[tidyverse]]
