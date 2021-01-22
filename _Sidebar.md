@@ -1,6 +1,6 @@
 - [[Home]]
 
-- [[Before you begin]]
-
+- Before you begin
+   - [[packages]]
 - [[ggplot2]]
 - [[tidyverse]]
