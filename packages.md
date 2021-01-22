@@ -1,7 +1,8 @@
 ----
 
 ## Installing packages
-<img align="right"  width = "400" src="images/byb/install_package.png">
+<img align="right"  width = "400" src="https://github.com/kaizadp/introductoryR/blob/master/images/byb/install_package.png">
+
 
 ### from CRAN  
 #### OPTION 1: search the CRAN database  
