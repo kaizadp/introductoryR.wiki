@@ -6,6 +6,10 @@
    - [[working directory]]
    - [[RStudio tips]]
 
+- **Basics**
+   - [[importing data]]
+   - [[built-in datasets]]
+
 - **Exploring your data**
    - [[names and head]]
    - [[skimr]]
