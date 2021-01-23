@@ -7,7 +7,7 @@ Some useful datasets include:
 - `mtcars`
 - `diamonds`
 - `dplyr::starwars`
-- `palmerpenguins::penguins`
+- [`palmerpenguins::penguins`](https://github.com/allisonhorst/palmerpenguins)
 
 † The `iris` dataset has been used as the go-to dataset for tutorials for *years*, leading to "iris fatigue", for example [this](https://twitter.com/JeremyMorrell/status/1035620561018335234?s=20). There has also been some debate about retiring this dataset, see [here](https://armchairecology.blog/iris-dataset/). 
 
