@@ -4,7 +4,7 @@ Some useful datasets include:
 
 - `iris` †
 - `mpg`
-- `cars`
+- `mtcars`
 - `diamonds`
 - `dplyr::starwars`
 - `palmerpenguins::penguins`
