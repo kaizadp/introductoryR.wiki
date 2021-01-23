@@ -19,7 +19,7 @@
    - [[multivariate statistics]] (PCA)
 
 
-- ** Data visualization**   
+- **Data visualization**   
    - [[ggplot2]]
 
 - **Data processing and cleaning**
