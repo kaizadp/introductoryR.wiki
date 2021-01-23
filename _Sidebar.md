@@ -13,6 +13,10 @@
 - **Exploring your data**
    - [[names and head]]
    - [[skimr]]
-- [[basic statistics]]
+
+- **Statistics**
+   - [[univariate statistics]] (ANOVA, LME)
+   - [[multivariate statistics]] (PCA)
+
 - [[ggplot2]]
 - [[tidyverse]]
