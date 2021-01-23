@@ -7,8 +7,10 @@
 
 ### to import .xlsx or .xls files
 
-`library(readxl)`   
-`read_excel("FILE/PATH/AND/NAME", sheet = "SHEETNAME")`
+```
+library(readxl)
+read_excel("FILE/PATH/AND/NAME", sheet = "SHEETNAME")
+```
 
 
 ### to import .txt files
