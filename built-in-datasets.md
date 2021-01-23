@@ -14,7 +14,7 @@ Some useful datasets include:
 The [`penguins`](https://github.com/allisonhorst/palmerpenguins) dataset is an almost obvious replacement, because it has a similar data structure, including both numerical and categorical variables that lend themselves to data analysis and visualization. Many of the tutorials in this repo use the `penguins` dataset.
  
  
-
+***
  
 Check out [RStartHere](https://github.com/rstudio/RStartHere) for more datasets, including:
 
