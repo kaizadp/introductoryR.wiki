@@ -6,7 +6,8 @@ read.csv("FILE/PATH/AND/NAME")
 
 or
 
-``` read_csv("FILE/PATH/AND/NAME")
+```
+read_csv("FILE/PATH/AND/NAME")
 ```
 
 
@@ -20,4 +21,5 @@ read_excel("FILE/PATH/AND/NAME", sheet = "SHEETNAME")
 
 ### to import .txt files
 
-``` read_table("FILE/PATH/AND/NAME") ```
+```
+read_table("FILE/PATH/AND/NAME") ```
