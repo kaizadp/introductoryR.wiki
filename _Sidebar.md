@@ -1,6 +1,6 @@
 - [[Home]]
 
-- Before you begin
+- **Before you begin**
    - [[RStudio]]
    - [[packages]]
    - [[working directory]]
