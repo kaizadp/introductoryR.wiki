@@ -1,6 +1,9 @@
 ### to import .csv files
 
-``` read.csv("FILE/PATH/AND/NAME") ```
+``` read.csv("FILE/PATH/AND/NAME")
+```
+
+or
 
 ``` read_csv("FILE/PATH/AND/NAME")
 ```
