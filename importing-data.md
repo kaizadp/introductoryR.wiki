@@ -22,4 +22,5 @@ read_excel("FILE/PATH/AND/NAME", sheet = "SHEETNAME")
 ### to import .txt files
 
 ```
-read_table("FILE/PATH/AND/NAME") ```
+read_table("FILE/PATH/AND/NAME")
+```
