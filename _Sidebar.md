@@ -18,5 +18,9 @@
    - [[univariate statistics]] (ANOVA, LME)
    - [[multivariate statistics]] (PCA)
 
-- [[ggplot2]]
-- [[tidyverse]]
+
+- ** Data visualization**   
+   - [[ggplot2]]
+
+- **Data processing and cleaning**
+   - [[tidyverse]]
