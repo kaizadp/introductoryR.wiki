@@ -11,7 +11,7 @@
    - [[built-in datasets]]
 
 - **Exploring your data**
-   - [[names and head]]
+   - [[names, str, head]]
    - [[skimr]]
 
 - **Statistics**
