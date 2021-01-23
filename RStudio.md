@@ -1,5 +1,6 @@
 ## The RStudio layout
-<img align="left" heignt = "800" width = "1000" src="images/byb/rstudio_layout.png">
+<img height = 500 src="https://github.com/kaizadp/introductoryR/blob/master/images/byb/rstudio_layout.png">
+
 
 R-script files are loaded in the top left panel.  
 To run a line of code, move the cursor to the line and (a) click `Run` or (b) use `cmd+return` (Mac) or `ctrl+enter` (PC).  
