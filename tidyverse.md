@@ -7,3 +7,11 @@ These are tutorials to help you use `{tidyverse}` packages for data processing a
 Basic functions for renaming columns, subsetting, mutating, summarizing data
 
 ---
+
+### `if_else` and `case_when`
+
+---
+
+### working with strings
+
+---
