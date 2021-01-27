@@ -1,0 +1,14 @@
+These are tutorials to help you prepare graphs using `{ggplot2}`.
+
+
+---
+
+### [`{ggplot2}` basics](https://github.com/kaizadp/introductoryR/blob/master/1-code/3-ggplot_markdown.md)
+
+This tutorial walks you through basic steps to set up a plot. Learn about different types of plots, customizations like color, shape, size, and customizing axes and legends.  
+
+---
+
+### [`{ggplot2}` practice](https://github.com/kaizadp/introductoryR/blob/master/3-practice/1-ggplot_practice.md)
+
+This tutorial has plots that you can try to replicate, to practice `{ggplot}` code. Hints and code available.
