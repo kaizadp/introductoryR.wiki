@@ -1,3 +1,7 @@
+<img align="left" src="https://github.com/kaizadp/introductoryR/blob/master/images/wiki/auntjosephine_grammar.jpg">
+
+### The Grammar of Graphics
+
 These are tutorials to help you prepare graphs using `{ggplot2}`.
 
 
