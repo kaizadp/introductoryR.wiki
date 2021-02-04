@@ -1,9 +1,10 @@
-<img align="left" src="https://github.com/kaizadp/introductoryR/blob/master/images/wiki/auntjosephine_grammar.jpg">
+<img align="left" height="250" src="https://github.com/kaizadp/introductoryR/blob/master/images/wiki/auntjosephine_grammar.jpg">
 
 ### The Grammar of Graphics
 
-These are tutorials to help you prepare graphs using `{ggplot2}`.
+The `{ggplot2}` package is a useful tool for preparing graphs and graphics.
 
+Included below are tutorials for preparing basic `ggplot2` graphs as well as specific examples of different chart types.
 
 ---
 
