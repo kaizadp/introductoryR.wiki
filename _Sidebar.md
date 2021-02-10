@@ -25,4 +25,7 @@
 - **Data processing and cleaning**
    - [[tidyverse]]
 
+- **Functions**
+   - making your own functions
+
 - [[RMarkdown]]
