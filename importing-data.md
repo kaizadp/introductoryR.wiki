@@ -1,3 +1,6 @@
+<img align="left" width = 300 src="https://github.com/kaizadp/introductoryR/blob/master/images/wiki/data_startrek.jpg">
+
+
 ### to import .csv files
 
 ```
