@@ -20,7 +20,7 @@
 
 
 - **Data visualization**   
-   - [[ggplot2]]
+   - [[ggplot2: the Grammar of Graphics]]
       - ggplot basics
       - formatting legends
       - working with scales
