@@ -21,6 +21,12 @@
 
 - **Data visualization**   
    - [[ggplot2]]
+      - ggplot basics
+      - formatting legends
+      - working with scales
+      - specific examples
+      - ggplot practice
+
 
 - **Data processing and cleaning**
    - [[tidyverse]]
