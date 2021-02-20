@@ -7,6 +7,14 @@ The `{ggplot2}` package is a useful tool for preparing graphs and graphics.
 
 Included below are tutorials for preparing basic `ggplot2` graphs as well as specific examples of different chart types.
 
+
+These tutorials use data from the `{palmerpenguins}` package.
+
+```
+library(ggplot2)
+library(palmerpenguins)
+```
+
 ---
 
 ### [`{ggplot2}` basics](https://github.com/kaizadp/introductoryR/blob/master/1-code/3-ggplot_basics.md)
