@@ -1,4 +1,4 @@
-<img align="left" height="220" src="https://github.com/kaizadp/introductoryR/blob/master/images/wiki/auntjosephine_grammar.jpg">
+<img align="left" height="230" src="https://github.com/kaizadp/introductoryR/blob/master/images/wiki/auntjosephine_grammar.jpg">
 
 
 ### The Grammar of Graphics
