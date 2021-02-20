@@ -1,5 +1,6 @@
 <img align="left" height="250" src="https://github.com/kaizadp/introductoryR/blob/master/images/wiki/auntjosephine_grammar.jpg">
 
+
 ### The Grammar of Graphics
 
 The `{ggplot2}` package is a useful tool for preparing graphs and graphics.
