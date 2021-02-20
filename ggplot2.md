@@ -8,7 +8,7 @@ Included below are tutorials for preparing basic `ggplot2` graphs as well as spe
 
 ---
 
-### [`{ggplot2}` basics](https://github.com/kaizadp/introductoryR/blob/master/1-code/3-ggplot_markdown.md)
+### [`{ggplot2}` basics](https://github.com/kaizadp/introductoryR/blob/master/1-code/3-ggplot_basics.md)
 
 This tutorial walks you through basic steps to set up a plot. Learn about different types of plots, customizations like color, shape, size, and customizing axes and legends.  
 
