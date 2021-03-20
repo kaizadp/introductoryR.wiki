@@ -1,8 +1,9 @@
+<img align="right" width=350 src="https://github.com/kaizadp/introductoryR/blob/master/images/wiki/iris.jpg">
+
 RStudio has some built-in datasets, which are useful for practicing data analysis and visualization. Many packages also have their own datasets you can use.
 
 Some useful datasets include:
 
-<img align="right" width=350 src="https://github.com/kaizadp/introductoryR/blob/master/images/wiki/iris.jpg">
 
 - `iris` †
 - `mpg`
