@@ -1,3 +1,18 @@
+
+The `{tidyverse}` is a nice alternative to many base R functions for data cleaning and visualization. 
+
+`{tidyverse}` is a set of eight packages that perform different functions.
+
+* ggplot2
+* tibble
+* tidyr
+* readr
+* dplyr
+* purr
+* stringr
+* forcats
+
+
 These are tutorials to help you use `{tidyverse}` packages for data processing and cleaning.
 
 
