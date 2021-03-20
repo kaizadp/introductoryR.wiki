@@ -17,6 +17,14 @@ The `{tidyverse}` is a nice alternative to many base R functions for data cleani
 
 These are tutorials to help you use `{tidyverse}` packages for data processing and cleaning.
 
+---
+### using pipes
+
+The pipe (`%>%`) is an important part of the tidyverse. It is used to chain multiple functions together in sequence.
+
+`a %>% b %>% c` would mean "start with a, *and then* perform b, *and then* perform c"
+
+[pipe example]()
 
 ---
 ### [`{dplyr}` basics](https://github.com/kaizadp/introductoryR/blob/master/1-code/4-tidyverse_markdown.md)
