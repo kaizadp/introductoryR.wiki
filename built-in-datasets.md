@@ -2,6 +2,8 @@ RStudio has some built-in datasets, which are useful for practicing data analysi
 
 Some useful datasets include:
 
+<img align="right" width=250 src="https://github.com/kaizadp/introductoryR/blob/master/images/wiki/iris.jpg">
+
 - `iris` †
 - `mpg`
 - `mtcars`
