@@ -28,4 +28,7 @@ read_excel("FILE/PATH/AND/NAME", sheet = "SHEETNAME")
 read_table("FILE/PATH/AND/NAME")
 ```
 
-Sometimes, you may have a ~weird~ atypical file format/encoding, in which case you may need to play with different options or encoding arguments. [Google is your friend](https://twitter.com/effinbirds/status/934926651678486528).
+
+#### note:
+- Make sure you enter the correct path and name, *including upper/lower case and special characters* .
+- Sometimes, you may have a ~weird~ atypical file format/encoding, in which case you may need to play with different options or encoding arguments. [Google is your friend](https://twitter.com/effinbirds/status/934926651678486528).
