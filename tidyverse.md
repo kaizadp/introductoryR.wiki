@@ -1,3 +1,5 @@
+<img align="right" width="250" src="https://github.com/kaizadp/introductoryR/blob/master/images/wiki/magrittr_pipe.png">
+
 
 The `{tidyverse}` is a nice alternative to many base R functions for data cleaning and visualization. 
 
