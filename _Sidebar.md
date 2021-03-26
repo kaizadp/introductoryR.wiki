@@ -4,6 +4,7 @@
    - [[RStudio]]
    - [[packages]]
    - [[working directory]]
+   - [[troubleshooting]]
    - [[RStudio tips]]
 
 - **Basics**
