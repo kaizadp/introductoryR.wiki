@@ -7,6 +7,7 @@ Check for:
 - unpaired parentheses or brackets
 - spelling
 - upper vs. lower case 
+- working directory issues
 
 
 Online forums like [StackOverflow](https://stackoverflow.com) and [RStudio Community](https://community.rstudio.com) are useful online forums.
