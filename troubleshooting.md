@@ -1,0 +1,14 @@
+## Troubleshooting your script
+
+Having trouble running your script?
+Check for:
+
+- misplaced commas
+- unpaired parentheses or brackets
+- spelling
+- upper vs. lower case 
+
+
+Online forums like [StackOverflow](https://stackoverflow.com) and [RStudio Community](https://community.rstudio.com) are useful online forums.
+
+[This](https://twitter.com/effinbirds/status/934926651678486528) is a good resource when trying to fix errors in your code.
