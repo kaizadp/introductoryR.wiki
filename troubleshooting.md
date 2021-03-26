@@ -10,6 +10,6 @@ Check for:
 - working directory issues
 
 
-Online forums like [StackOverflow](https://stackoverflow.com) and [RStudio Community](https://community.rstudio.com) are useful online forums.
+Online forums like [StackOverflow](https://stackoverflow.com) and [RStudio Community](https://community.rstudio.com) are often useful.
 
 [This](https://twitter.com/effinbirds/status/934926651678486528) is a good resource when trying to fix errors in your code.
