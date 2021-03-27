@@ -31,7 +31,7 @@ This tutorial has plots that you can try to replicate, to practice `{ggplot}` co
 ### Some specific examples
 
 - [bar graphs](https://github.com/kaizadp/introductoryR/blob/master/1-code/ggplot_bargraphs.md)
-- [raincloud plots](https://github.com/RainCloudPlots/RainCloudPlots)
+- [raincloud plots](https://github.com/kaizadp/introductoryR/blob/master/1-code/ggplot_raincloud.md)
 
 ---
 
