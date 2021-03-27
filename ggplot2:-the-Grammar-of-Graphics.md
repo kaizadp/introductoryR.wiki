@@ -25,3 +25,10 @@ This tutorial walks you through basic steps to set up a plot. Learn about differ
 ### [`{ggplot2}` practice](https://github.com/kaizadp/introductoryR/blob/master/3-practice/1-ggplot_practice.md)
 
 This tutorial has plots that you can try to replicate, to practice `{ggplot}` code. Hints and code available.
+
+---
+
+### Some examples
+
+- [bar graphs](https://github.com/kaizadp/introductoryR/blob/master/1-code/ggplot_bargraphs.md)
+- [raincloud plots]()
