@@ -28,7 +28,18 @@ This tutorial has plots that you can try to replicate, to practice `{ggplot}` co
 
 ---
 
-### Some examples
+### Some specific examples
 
 - [bar graphs](https://github.com/kaizadp/introductoryR/blob/master/1-code/ggplot_bargraphs.md)
 - [raincloud plots](https://github.com/RainCloudPlots/RainCloudPlots)
+
+---
+
+### Combining plots
+
+
+---
+
+### `ggplot2` add-ons and packages
+
+
