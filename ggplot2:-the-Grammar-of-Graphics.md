@@ -31,4 +31,4 @@ This tutorial has plots that you can try to replicate, to practice `{ggplot}` co
 ### Some examples
 
 - [bar graphs](https://github.com/kaizadp/introductoryR/blob/master/1-code/ggplot_bargraphs.md)
-- [raincloud plots]()
+- [raincloud plots](https://github.com/RainCloudPlots/RainCloudPlots)
