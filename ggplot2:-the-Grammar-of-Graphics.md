@@ -20,6 +20,14 @@ library(palmerpenguins)
 
 This tutorial walks you through basic steps to set up a plot. Learn about different types of plots, customizations like color, shape, size, and customizing axes and legends.  
 
+### [`{ggplot2}` themes](https://github.com/kaizadp/introductoryR/blob/master/1-code/3-ggplot_themes.md)
+
+Customize themes and general plot formatting, such as background, font size, axis labels, etc.
+
+### [`{ggplot2}` facets](https://github.com/kaizadp/introductoryR/blob/master/1-code/3-ggplot_facets.md)
+
+Split your plot into facets (panels)
+
 ---
 
 ### [`{ggplot2}` practice](https://github.com/kaizadp/introductoryR/blob/master/3-practice/1-ggplot_practice.md)
