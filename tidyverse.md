@@ -24,7 +24,7 @@ The pipe (`%>%`) is an important part of the tidyverse. It is used to chain mult
 
 `a %>% b %>% c` would mean "start with a, *and then* perform b, *and then* perform c"
 
-[pipe example]()
+[pipe example](https://github.com/kaizadp/introductoryR/blob/master/1-code/tidyverse-pipes.md)
 
 ---
 ### [`{dplyr}` basics](https://github.com/kaizadp/introductoryR/blob/master/1-code/4-tidyverse_markdown.md)
