@@ -36,3 +36,7 @@
    - making your own functions
 
 - [[RMarkdown]]
+
+- **GitHub**
+   - [[GitHub tokens]]
+   - using GitHub
