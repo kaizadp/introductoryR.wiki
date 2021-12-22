@@ -6,4 +6,4 @@ Below, you can find information on setting up and managing Personal Access Token
 
 [Creating a PAT](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token)
 
-[Storing PAT credentials in R](https://happygitwithr.com/credential-caching.html#credential-caching)
+[Storing PAT credentials in R](https://happygitwithr.com/https-pat.html?q=credential#store-credentials-through-organic-git-use)
