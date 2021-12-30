@@ -7,3 +7,7 @@ Below, you can find information on setting up and managing Personal Access Token
 [Creating a PAT](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token)
 
 [Storing PAT credentials in R](https://usethis.r-lib.org/articles/git-credentials.html)
+
+ ```
+ gitcreds::gitcreds_set()
+ ```
