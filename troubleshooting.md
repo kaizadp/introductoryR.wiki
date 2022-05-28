@@ -1,4 +1,6 @@
-## Troubleshooting your script
+<img align="right" width = 400 src="https://github.com/kaizadp/introductoryR/blob/master/images/wiki/rosadiaz.jpeg">
+
+
 
 Having trouble running your script?
 Check for:
