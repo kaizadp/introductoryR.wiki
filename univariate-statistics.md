@@ -1,4 +1,4 @@
-Read about running ANOVA, HSD [here](https://github.com/kaizadp/introductoryR/blob/master/1-code/stats_markdown.md).
+Read about running ANOVA, HSD [here](https://github.com/kaizadp/introductoryR/blob/master/1-code/stats_markdown-ANOVA.md).
 
 Relevant functions are:
 
