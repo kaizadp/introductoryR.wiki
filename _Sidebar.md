@@ -3,6 +3,7 @@
 - **Before you begin**
    - [[RStudio]]
    - [[packages]]
+     - [[trouble installing packages?]]
    - [[working directory]]
    - [[troubleshooting]]
    - [[RStudio tips]]
