@@ -32,6 +32,11 @@
 
 - **Data processing and cleaning**
    - [[tidyverse]]
+      - using pipes
+      - {dplyr} I: basics
+      - {dplyr} II
+      - working with strings
+
 
 - **Functions**
    - making your own functions
