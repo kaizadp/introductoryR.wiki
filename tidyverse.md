@@ -31,6 +31,13 @@ The pipe (`%>%`) is an important part of the tidyverse. It is used to chain mult
 
 Basic functions for renaming columns, subsetting, mutating, summarizing data
 
+
+---
+
+### [tidyverse II](https://github.com/kaizadp/introductoryR/blob/master/1-code/tidyverse-dplyr_2.md)
+
+Some more functions for data processing/cleaning
+
 ---
 
 ### `if_else` and `case_when`
