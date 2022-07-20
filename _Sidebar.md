@@ -1,6 +1,7 @@
 - [[Home]]
 
 - **Before you begin**
+   - [[What do I need to download?]]
    - [[RStudio]]
    - [[packages]]
      - [[trouble installing packages?]]
