@@ -4,10 +4,10 @@ As of August 13, 2021, GitHub has discontinued the use of password authenticatio
 Below, you can find information on setting up and managing Personal Access Tokens.
  
 
-[Creating a PAT](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token)
+1. [Creating a PAT](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token)
 
-[Storing PAT credentials in R](https://usethis.r-lib.org/articles/git-credentials.html)
-
+2. [Storing PAT credentials in R](https://usethis.r-lib.org/articles/git-credentials.html). 
+Full details in the link. But in short, run this line as is in R. When prompted, enter the new PAT. 
  ```
  gitcreds::gitcreds_set()
  ```
