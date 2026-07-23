@@ -30,6 +30,7 @@
       - specific examples
       - ggplot practice
 
+   - [[color palettes]]
 
 - **Data processing and cleaning**
    - [[tidyverse]]
