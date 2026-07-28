@@ -12,7 +12,7 @@ Some useful datasets include:
 - `dplyr::starwars`
 - [`palmerpenguins::penguins`](https://github.com/allisonhorst/palmerpenguins)
 
-† The `iris` dataset has been used as the go-to dataset for tutorials for *years*, leading to "iris fatigue", for example [this](https://twitter.com/JeremyMorrell/status/1035620561018335234?s=20). There has also been some debate about retiring this dataset, see [here](https://armchairecology.blog/iris-dataset/). 
+† The `iris` dataset has been used as the go-to dataset for tutorials for *years*, leading to "iris fatigue", for example [this](https://twitter.com/JeremyMorrell/status/1035620561018335234?s=20). There has also been some debate about retiring this dataset. 
 
 The [`penguins`](https://github.com/allisonhorst/palmerpenguins) dataset is an almost obvious replacement, because it has a similar data structure, including both numerical and categorical variables that lend themselves to data analysis and visualization. Many of the tutorials in this repo use the `penguins` dataset.
  
